@@ -126,7 +126,9 @@ html[data-color-scheme="light"] .badge-level3 {
 ._comp_status_prepend__contents .badge,
 ._feat_compose__textareaWrapper .badge,
 .collection-preview .badge,
-._feat_navigation_panel__root .badge {
+._feat_navigation_panel__root .badge,
+._feat_navigation_panel_collapsed__list .badge,
+.avatar-group .badge {
   display: none;
 }
 
