@@ -4,6 +4,14 @@
   width: clamp(360px, var(--available-width) / 4 - var(--multi-column-gap), 600px) !important;
 }
 
+/* Increase min-height of editor */
+
+@media (min-width: 759px) {
+  ._feat_compose__textareaWrapper ._feat_compose__textarea {
+    min-height: 6lh;
+  }
+}
+
 /* Fix image margins on error pages */
 
 body.error .dialog__illustration img {
